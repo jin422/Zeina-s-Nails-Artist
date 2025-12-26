@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Zeina's Nail Art Gallery</title>
+    <meta name="description" content="Browse our gallery of nail art designs including gel nails, nail art, French manicures, and pedicures.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Social Media Buttons -->
+    <div class="social-media-fixed">
+        <a href="https://wa.me/96181425729?text=Hi%20Zeina!%20I'd%20like%20to%20book%20a%20nail%20appointment%20or%20ask%20about%20your%20services."
+            target="_blank" class="social-media-btn whatsapp-btn">
+            <i class="fab fa-whatsapp"></i>
+            <span class="social-tooltip">Book via WhatsApp</span>
+        </a>
+        <a href="https://instagram.com/nailsbyzeinah" target="_blank" class="social-media-btn instagram-btn">
+            <i class="fab fa-instagram"></i>
+            <span class="social-tooltip">Follow on Instagram</span>
+        </a>
+    </div>
+
+    <!-- Language Toggle -->
+    <div class="language-toggle">
+        <div class="quote" id="quote">"Your nails are the jewels of your hands"</div>
+        <label class="toggle-switch">
+            <input type="checkbox" id="languageToggle">
+            <span class="toggle-slider"></span>
+        </label>
+    </div>
+
+    <!-- Header -->
+    <header id="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-spa"></i>
+                    <div class="logo-text">
+                        Zeina's Nails
+                        <span class="logo-sub">PREMIUM NAIL ARTISTRY</span>
+                    </div>
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html" data-i18n="home">Home</a></li>
+                    <li><a href="about.html" data-i18n="about">About</a></li>
+                    <li><a href="services.html" data-i18n="services">Services</a></li>
+                    <li><a href="portfolio.html" class="active" data-i18n="portfolio">Portfolio</a></li>
+                    <li><a href="booking.html" data-i18n="booking">Book Now</a></li>
+                    <li><a href="contact.html" data-i18n="contact">Contact</a></li>
+                    <li><a href="booking.html" class="booking-nav-btn" data-i18n="bookNowNav">Book Now</a></li>
+                    <li><a href="mybookings.html" class="my-bookings-nav" data-i18n="mybookings">My Bookings</a></li>
+                </ul>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" style="min-height: 60vh;">
+        <div class="hero-content">
+            <h1 data-i18n="portfolioTitle">My Portfolio</h1>
+            <p data-i18n="portfolioSubtitle">A showcase of my recent work and creative nail art designs</p>
+        </div>
+    </section>
+
+    <!-- Portfolio Gallery -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-i18n="recentWork">Recent Work</h2>
+                <p data-i18n="browsePortfolio">Browse through my latest nail art creations</p>
+            </div>
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all" data-i18n="all">All</button>
+                <button class="filter-btn" data-filter="gel" data-i18n="gelNails">Gel Nails</button>
+                <button class="filter-btn" data-filter="art" data-i18n="nailArt">Nail Art</button>
+                <button class="filter-btn" data-filter="french" data-i18n="french">French</button>
+                <button class="filter-btn" data-filter="pedicure" data-i18n="pedicure">Pedicure</button>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="gel">
+                    <img src="images/gel.webp"
+                        alt="Gel Nails" class="portfolio-img" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <h3 data-i18n="ombreGel">Ombré Gel</h3>
+                        <p data-i18n="ombreDesc">Beautiful gradient effect with soft pink tones</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="art">
+                    <img src="images/art2.webp"
+                        alt="Nail Art" class="portfolio-img" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <h3 data-i18n="floralDesign">Spiral Design</h3>
+                        <p data-i18n="floralDesc">Hand-painted Spiral with 3D elements</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="french">
+                    <img src="images/french.webp"
+                        alt="French Manicure" class="portfolio-img" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <h3 data-i18n="modernFrench">Modern French</h3>
+                        <p data-i18n="modernFrenchDesc">Contemporary twist on a classic style</p>
+                    </div>
+                </div>
+                 <div class="portfolio-item" data-category="french">
+                    <img src="images/french 2.webp"
+                        alt="French Manicure" class="portfolio-img" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <h3 data-i18n="modernFrench">Modern French</h3>
+                        <p data-i18n="modernFrenchDesc">Contemporary twist on a classic style</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="gel">
+                    <img src="images/gel 2.webp"
+                        alt="Gel Nails" class="portfolio-img" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <h3 data-i18n="glitterAccent">Glitter Accent</h3>
+                        <p data-i18n="glitterDesc">Subtle sparkle for a special occasion</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="gel">
+                    <img src="images/gel3.webp"
+                        alt="Gel Nails" class="portfolio-img" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <h3 data-i18n="glitterAccent">Glitter Accent</h3>
+                        <p data-i18n="glitterDesc">Subtle sparkle for a special occasion</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="art">
+                    <img src="images/art.webp"
+                        alt="Nail Art" class="portfolio-img" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <h3 data-i18n="geometric">Geometric Design</h3>
+                        <p data-i18n="geometricDesc">Clean lines and modern design</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="pedicure">
+                    <img src="images/pedicure.webp"
+                        alt="Spa Pedicure" class="portfolio-img" loading="lazy">
+                    <div class="portfolio-overlay">
+                        <h3 data-i18n="luxuryPedicure">Luxury Pedicure</h3>
+                        <p data-i18n="pedicureDesc">Relaxing spa treatment for beautiful feet</p>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 50px;">
+                <a href="booking.html" class="btn" data-i18n="bookYourAppointment">Book Your Appointment</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Back to Top -->
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Zeina's Nails</h3>
+                    <p data-i18n="footerTagline">Premium nail artistry with a focus on elegance, creativity, and client satisfaction. Based in Tripoli, Lebanon.</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com/nailsbyzeinah" target="_blank" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="https://facebook.com" target="_blank" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://pinterest.com" target="_blank" class="social-link"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="https://tiktok.com" target="_blank" class="social-link"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3 data-i18n="quickLinks">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html" data-i18n="home">Home</a></li>
+                        <li><a href="about.html" data-i18n="about">About</a></li>
+                        <li><a href="services.html" data-i18n="services">Services</a></li>
+                        <li><a href="portfolio.html" data-i18n="portfolio">Portfolio</a></li>
+                        <li><a href="booking.html" data-i18n="booking">Book Now</a></li>
+                        <li><a href="mybookings.html" data-i18n="mybookings">My Bookings</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3 data-i18n="contactInfoFooter">Contact Info</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt" style="margin-right: 10px;"></i> Beddawi Mountain, Tripoli</li>
+                        <li><i class="fas fa-phone-alt" style="margin-right: 10px;"></i> +961 81 425 729</li>
+                        <li><i class="fas fa-envelope" style="margin-right: 10px;"></i> Alyzeinah@gmail.com</li>
+                        <li><i class="fab fa-instagram" style="margin-right: 10px;"></i> @nailsbyzeinah</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; <span id="currentYear"></span> Zeina's Nails. <span data-i18n="rights">All Rights Reserved.</span> | <span data-i18n="designedWith">Designed by Jinan Mirie</span> <i class="fas fa-heart" style="color: var(--accent);"></i></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
